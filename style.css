@@ -1,0 +1,69 @@
+html{
+    font-family: helvetica;
+    background-color: #ddd;
+}
+.container{
+    max-width: 1100px;
+    background-color: #fff;
+    position: relative;
+    margin: 50px auto;
+    padding: 20px 50px 20px 50px;
+}
+.bold{
+    font-weight: bold;
+}
+.titulo1{
+    text-align: center;
+}
+.subtitulo1{
+    text-align: center;
+}
+.img1{
+    text-align: center;
+    margin-top: 30px;
+}
+.biografia{
+    padding: 25px 0;
+    margin: 25px 0;
+    border-top: 1px dashed #ddd;
+    border-bottom: 1px dashed #ddd;
+}
+.biografia2{
+    padding: 25px 0;
+    margin: 25px 0;
+    border-bottom: 1px dashed #ddd;
+}
+.citaçoes{
+    background-color: #ddd;
+    padding: 30px;
+   
+}
+.citaçoes blockquote{
+    font-weight: bold;
+    font-size: 30px;
+    
+}
+.citaçoes p{
+    font-style: italic;
+}
+.curiosidades{
+    padding: 25px 0;
+    margin: 25px 0;
+    border-top: 1px dashed #ddd;
+    border-bottom: 1px dashed #ddd;
+}
+.curiosidades li{
+    padding: 13px 0px;
+    font-style: italic;
+}
+.history-tenis{
+    margin-top: px;
+    text-align: normal;
+}
+
+.img2{
+    text-align: center;
+    margin-top: 30px; 
+    border-bottom: 1px dashed #ddd;
+}
+
